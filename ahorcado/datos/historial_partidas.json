@@ -1,0 +1,154 @@
+[
+    {
+        "fecha": "2026-12-06 20:27:37",
+        "categoria": "PROGRAMACION",
+        "palabra": "VARIABLE",
+        "errores": 6,
+        "puntaje": 45,
+        "resultado": "DERROTA"
+    },
+    {
+        "fecha": "2026-12-06 20:31:02",
+        "categoria": "PROGRAMACION",
+        "palabra": "VARIABLE",
+        "errores": 2,
+        "puntaje": 155,
+        "resultado": "VICTORIA"
+    },
+    {
+        "fecha": "2026-12-06 21:03:06",
+        "categoria": "PROGRAMACION",
+        "palabra": "ARQUITECTURA",
+        "errores": 6,
+        "puntaje": 215,
+        "resultado": "DERROTA"
+    },
+    {
+        "fecha": "2026-12-06 21:05:19",
+        "categoria": "PROGRAMACION",
+        "palabra": "CONDICIONAL",
+        "errores": 6,
+        "puntaje": 30,
+        "resultado": "DERROTA"
+    },
+    {
+        "fecha": "2026-12-06 21:05:50",
+        "categoria": "PROGRAMACION",
+        "palabra": "PYTHON",
+        "errores": 6,
+        "puntaje": 0,
+        "resultado": "DERROTA"
+    },
+    {
+        "fecha": "2026-12-06 21:06:04",
+        "categoria": "PROGRAMACION",
+        "palabra": "PYTHON",
+        "errores": 1,
+        "puntaje": 140,
+        "resultado": "VICTORIA"
+    },
+    {
+        "fecha": "2026-12-06 21:06:16",
+        "categoria": "PROGRAMACION",
+        "palabra": "ARQUITECTURA",
+        "errores": 0,
+        "puntaje": 310,
+        "resultado": "VICTORIA"
+    },
+    {
+        "fecha": "2026-12-06 21:23:39",
+        "categoria": "PROGRAMACION",
+        "palabra": "CONDICIONAL",
+        "errores": 6,
+        "puntaje": 30,
+        "resultado": "DERROTA"
+    },
+    {
+        "fecha": "2026-12-06 21:24:46",
+        "categoria": "PAISES",
+        "palabra": "COLOMBIA",
+        "errores": 5,
+        "puntaje": 155,
+        "resultado": "VICTORIA"
+    },
+    {
+        "fecha": "2026-12-06 21:25:10",
+        "categoria": "PAISES",
+        "palabra": "MEXICO",
+        "errores": 0,
+        "puntaje": 295,
+        "resultado": "VICTORIA"
+    },
+    {
+        "fecha": "2026-12-06 21:25:27",
+        "categoria": "PAISES",
+        "palabra": "COLOMBIA",
+        "errores": 3,
+        "puntaje": 450,
+        "resultado": "VICTORIA"
+    },
+    {
+        "fecha": "2026-12-06 21:25:34",
+        "categoria": "PAISES",
+        "palabra": "CANADA",
+        "errores": 6,
+        "puntaje": 480,
+        "resultado": "DERROTA"
+    },
+    {
+        "fecha": "2026-12-06 21:25:54",
+        "categoria": "TECNOLOGIA",
+        "palabra": "HARDWARE",
+        "errores": 6,
+        "puntaje": 60,
+        "resultado": "DERROTA"
+    },
+    {
+        "fecha": "2026-12-06 21:26:04",
+        "categoria": "TECNOLOGIA",
+        "palabra": "SERVIDOR",
+        "errores": 6,
+        "puntaje": 0,
+        "resultado": "DERROTA"
+    },
+    {
+        "fecha": "2026-12-06 21:26:11",
+        "categoria": "TECNOLOGIA",
+        "palabra": "SERVIDOR",
+        "errores": 0,
+        "puntaje": 155,
+        "resultado": "VICTORIA"
+    },
+    {
+        "fecha": "2026-12-06 21:29:17",
+        "categoria": "PROGRAMACION",
+        "palabra": "VARIABLE",
+        "errores": 6,
+        "puntaje": 30,
+        "resultado": "DERROTA"
+    },
+    {
+        "fecha": "2026-12-06 21:30:50",
+        "categoria": "PROGRAMACION",
+        "palabra": "OBJETO",
+        "errores": 6,
+        "puntaje": 15,
+        "resultado": "DERROTA"
+    },
+    {
+        "fecha": "2026-12-06 21:36:20",
+        "categoria": "PROGRAMACION",
+        "palabra": "CLASE",
+        "errores": 6,
+        "puntaje": 45,
+        "resultado": "DERROTA"
+    },
+    {
+        "fecha": "2026-12-06 21:36:34",
+        "categoria": "PROGRAMACION",
+        "palabra": "OBJETO",
+        "errores": 6,
+        "puntaje": 15,
+        "resultado": "DERROTA"
+    }
+]
